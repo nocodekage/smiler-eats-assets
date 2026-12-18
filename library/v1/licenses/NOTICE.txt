@@ -1,0 +1,9 @@
+Smiler Eats Library Lab
+Three.js (including addons) – MIT, three-MIT.txt
+Fraunces and DM Sans – SIL Open Font License, Fraunces-OFL.txt and DM-Sans-OFL.txt
+Meng To's Skills – technique references, MIT, MengTo-Skills.txt
+https://github.com/MengTo/Skills
+Wood Table 001 – Poly Haven, 2K diffuse map under CC0 1.0
+https://polyhaven.com/a/wood_table_001
+https://creativecommons.org/publicdomain/zero/1.0/
+These notices do not grant rights to the original story, photographs or application.
